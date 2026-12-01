@@ -1,6 +1,7 @@
 #include <iostream>
 using namespace std;
 
+// Implementation of our own Array with generics
 template<class T>
 
 struct Array 

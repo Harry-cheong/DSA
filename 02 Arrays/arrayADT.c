@@ -14,7 +14,7 @@ void Insert(struct Array *arr, int index, int x);
 void swap(int *x, int *y);
 int LinearSearch(struct Array *arr, int key);
 int BinarySearch(struct Array arr, int key);
-int RBinSearch(struct Array arr, int key);
+int RBinSearch(struct Array arr, int h, int l, int key);
 int Get(struct Array arr, int index);
 void Set(struct Array *arr, int index, int x);
 int Max(struct Array arr);
@@ -105,17 +105,17 @@ int BinSearch(struct Array arr, int key) {
     return -1;
 }
 
-int RBinSearch(int a[], int l, int h, int key) {
-    int  mid;
+int RBinSearch(struct Array arr, int h, int l, int key) {
+    int mid;
 
     if (l <= h) {
         mid = (l+h)/2;
-        if (key == a[mid])
+        if (key == arr.A[mid])
             return mid;
-        else if (key < a[mid])
-            return RBinSearch(a, l, h-1, key);
+        else if (key < arr.A[mid])
+            return RBinSearch(arr, l, h-1, key);
         else
-            return RBinSearch(a, mid+1, h, key);
+            return RBinSearch(arr, mid+1, h, key);
         return -1;
     }
     return 0;

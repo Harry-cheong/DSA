@@ -26,7 +26,7 @@ int BalanceFactor(struct Node *p){
 }
 
 // LL Rotation
-struct Node * LLRotation(struct Node *p){
+struct Node *LLRotation(struct Node *p){
     struct Node *pl = p->lchild;
     struct Node *plr=pl->rchild;
 
@@ -98,7 +98,7 @@ struct Node *RLRotation(struct Node *p){
 }
 
 // RInsert from BST
-struct Node * RInsert(struct Node *p, int key){
+struct Node *RInsert(struct Node *p, int key){
     struct Node *t=NULL;
     if(p==NULL) {
         t=(struct Node*)malloc(sizeof(struct Node));

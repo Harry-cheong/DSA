@@ -38,9 +38,7 @@ int add(struct Poly p1, struct Poly p2) {
         else {
             p3.t[k].exp = p1.t[i].exp;
             p3.t[k++].coeff = p1.t[i++].coeff + p2.t[j++].coeff;
-
-        }
-        
+        }   
     }
 }
 

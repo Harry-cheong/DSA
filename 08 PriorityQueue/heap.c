@@ -1,5 +1,11 @@
+// Array-based implementation of a max heap
+
+// Priority List Implementation
+// If we use an unsorted list, to remove the min/max value, lookup will be O(n), but inserting new element will be O(1)
+// If we use a sorted list, to insert the min/max value, we need to find the right index, so inserting new element will be O(n)
+
+// A more efficient implementation uses a binary heap, which allow both insertion and removal in O(logn) time.
 #include <stdio.h>
-#include <stdlib.h>
 
 void Insert(int A[],  int n){
     int temp, i = n;
